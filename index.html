@@ -128,7 +128,7 @@ nav{width:100%;justify-content:space-between;gap:12px;font-size:1.1rem}
      • Adresse ............... section « Adresse »
      • Horaires .............. section « Horaires »
      • Menu et prix .......... section « Le menu » (une ligne = un plat)
-     • Photos des plats ...... dossier img/ — voir « Photos » juste au-dessus du menu
+     • Photos des plats ...... fichiers JPG à la racine — voir « Photos » juste au-dessus du menu
      • Arabe ................. chaque texte a son data-ar="..." juste à côté
      Guide détaillé, exemples et checklist : README.md
      ═══════════════════════════════════════════════════════════════════════ -->
@@ -151,16 +151,16 @@ nav{width:100%;justify-content:space-between;gap:12px;font-size:1.1rem}
 </div>
 <section aria-label="Anneau 3D Street Food DZ"><div class="stage3d" id="stage"><div class="tilt"><div class="ring" id="ring"></div></div><p class="hint" data-ar="اسحب للتدوير">Fais glisser pour tourner</p></div></section>
 <!-- ✏️ MENU — pour ajouter un plat, copier une ligne .row et modifier nom / description / prix -->
-<!-- ✏️ PHOTOS — 4 plats ont une photo : img/…jpg (1024×1024). Pour en ajouter une, copier le bloc
-     <div class="dish"><img class="ph" src="img/mon-plat.jpg" alt="" width="1024" height="1024" loading="lazy" decoding="async"><h3 …>…</h3></div>
-     et déposer le fichier dans img/. Sans photo, laisser simplement <h3>…</h3> (mise en page inchangée). -->
+<!-- ✏️ PHOTOS — 4 plats ont une photo : …jpg (1024×1024). Pour en ajouter une, copier le bloc
+     <div class="dish"><img class="ph" src="mon-plat.jpg" alt="" width="1024" height="1024" loading="lazy" decoding="async"><h3 …>…</h3></div>
+     et déposer le fichier à la racine. Sans photo, laisser simplement <h3>…</h3> (mise en page inchangée). -->
 <section id="menu"><div class="wrap">
 <div class="sec-head"><h2 data-ar="القائمة">Le menu</h2><p data-ar="كل شيء يُحضَّر عند الطلب. الأسعار بالدينار الجزائري، دون مشروب.">Tout est fait à la commande. Prix en dinars algériens, boisson non comprise.</p></div>
 <div class="menu">
-<div class="row"><div class="dish"><img class="ph" src="img/burger-grille.jpg" alt="" width="1024" height="1024" loading="lazy" decoding="async"><h3 data-ar="برغر مشوي">Burger grillé</h3></div><p class="d" data-ar="لحم مشوي على النار، شيدر ذائب، بصل، مخلل، وصلصة البيت.">Steak grillé au feu, cheddar fondu, oignons, cornichons et sauce maison.</p><div class="p">500 <small data-ar="دج">DA</small></div></div>
-<div class="row"><div class="dish"><img class="ph" src="img/pizza-fromage.jpg" alt="" width="1024" height="1024" loading="lazy" decoding="async"><h3 data-ar="بيتزا بالجبن">Pizza au fromage</h3></div><p class="d" data-ar="عجينة رقيقة، صلصة طماطم، وخليط أجبان مأخوذة في الفرن.">Pâte fine, sauce tomate, mélange de fromages gratinés au four.</p><div class="p">600 <small data-ar="دج">DA</small></div></div>
-<div class="row"><div class="dish"><img class="ph" src="img/tacos-epice.jpg" alt="" width="1024" height="1024" loading="lazy" decoding="async"><h3 data-ar="تاكوس حار">Tacos épicé</h3></div><p class="d" data-ar="تورتيا مضغوطة، دجاج متبّل، جبن، وصلصة هريسة حارّة.">Tortilla pressée, poulet mariné, fromage et sauce harissa bien piquante.</p><div class="p">600 <small data-ar="دج">DA</small></div></div>
-<div class="row"><div class="dish"><img class="ph" src="img/poulet-frit.jpg" alt="" width="1024" height="1024" loading="lazy" decoding="async"><h3 data-ar="دجاج مقلي مع بطاطا">Poulet frit et frites</h3></div><p class="d" data-ar="قطع دجاج مقرمشة مع حصة كبيرة من البطاطا المقلية.">Morceaux de poulet croustillants servis avec une grande portion de frites.</p><div class="p">700 <small data-ar="دج">DA</small></div></div>
+<div class="row"><div class="dish"><img class="ph" src="burger-grille.jpg" alt="" width="1024" height="1024" loading="lazy" decoding="async"><h3 data-ar="برغر مشوي">Burger grillé</h3></div><p class="d" data-ar="لحم مشوي على النار، شيدر ذائب، بصل، مخلل، وصلصة البيت.">Steak grillé au feu, cheddar fondu, oignons, cornichons et sauce maison.</p><div class="p">500 <small data-ar="دج">DA</small></div></div>
+<div class="row"><div class="dish"><img class="ph" src="pizza-fromage.jpg" alt="" width="1024" height="1024" loading="lazy" decoding="async"><h3 data-ar="بيتزا بالجبن">Pizza au fromage</h3></div><p class="d" data-ar="عجينة رقيقة، صلصة طماطم، وخليط أجبان مأخوذة في الفرن.">Pâte fine, sauce tomate, mélange de fromages gratinés au four.</p><div class="p">600 <small data-ar="دج">DA</small></div></div>
+<div class="row"><div class="dish"><img class="ph" src="tacos-epice.jpg" alt="" width="1024" height="1024" loading="lazy" decoding="async"><h3 data-ar="تاكوس حار">Tacos épicé</h3></div><p class="d" data-ar="تورتيا مضغوطة، دجاج متبّل، جبن، وصلصة هريسة حارّة.">Tortilla pressée, poulet mariné, fromage et sauce harissa bien piquante.</p><div class="p">600 <small data-ar="دج">DA</small></div></div>
+<div class="row"><div class="dish"><img class="ph" src="poulet-frit.jpg" alt="" width="1024" height="1024" loading="lazy" decoding="async"><h3 data-ar="دجاج مقلي مع بطاطا">Poulet frit et frites</h3></div><p class="d" data-ar="قطع دجاج مقرمشة مع حصة كبيرة من البطاطا المقلية.">Morceaux de poulet croustillants servis avec une grande portion de frites.</p><div class="p">700 <small data-ar="دج">DA</small></div></div>
 </div>
 <div style="height:40px"></div>
 </div></section>
